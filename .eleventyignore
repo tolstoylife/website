@@ -1,2 +1,5 @@
 src/_staging/
 src/sources/
+
+# Review rules for /code-review, never pages.
+src/**/REVIEW.md
